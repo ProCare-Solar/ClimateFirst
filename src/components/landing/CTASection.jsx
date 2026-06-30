@@ -43,7 +43,7 @@ export default function CTASection() {
               variant="outline"
               className="border-white/20 text-white bg-white/5 hover:bg-white/10 hover:text-white rounded-full px-10 py-7 text-lg font-bold"
             >
-              <a href="tel:1300123456">
+              <a href="tel:1300001817">
                 <Phone className="w-5 h-5 mr-2" />
                 Call Now
               </a>

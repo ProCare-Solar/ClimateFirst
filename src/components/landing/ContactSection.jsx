@@ -35,7 +35,7 @@ export default function ContactSection() {
       toast.success('Thank you! We\'ll be in touch within 2 hours.');
       setFormData({ name: '', email: '', phone: '', service: '', postcode: '', message: '' });
     } catch {
-      toast.error('Something went wrong. Please call 1300 123 456.');
+      toast.error('Something went wrong. Please call 1300 001 817.');
     } finally {
       setSubmitting(false);
     }
@@ -157,7 +157,7 @@ export default function ContactSection() {
             <div className="space-y-6">
               {/* Contact Cards */}
               {[
-                { icon: Phone, title: 'Call Us', detail: '1300 123 456', sub: 'Mon–Sat, 7am–7pm', href: 'tel:1300123456' },
+                { icon: Phone, title: 'Call Us', detail: '1300 001 817', sub: 'Mon–Sat, 7am–7pm', href: 'tel:1300001817' },
                 { icon: Mail, title: 'Email Us', detail: 'info@climatefirst.com.au', sub: 'We reply within 2 hours', href: 'mailto:info@climatefirst.com.au' },
                 { icon: MapPin, title: 'Service Area', detail: 'Greater Melbourne & Victoria', sub: 'All suburbs covered' },
                 { icon: Clock, title: 'Business Hours', detail: 'Mon–Sat: 7am–7pm', sub: 'Emergency support available' },

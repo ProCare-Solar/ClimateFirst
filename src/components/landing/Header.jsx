@@ -68,11 +68,11 @@ export default function Header() {
             </nav>
 
             <div className="hidden lg:flex items-center gap-3">
-              <a href="tel:1300123456" className={`flex items-center gap-2 text-sm font-semibold transition-colors ${
+              <a href="tel:1300001817" className={`flex items-center gap-2 text-sm font-semibold transition-colors ${
                 scrolled ? 'text-foreground' : 'text-white'
               }`}>
                 <Phone className="w-4 h-4" />
-                1300 123 456
+                1300 001 817
               </a>
               <Button
                 asChild
@@ -115,8 +115,8 @@ export default function Header() {
                 </a>
               ))}
               <div className="pt-4 space-y-3">
-                <a href="tel:1300123456" className="flex items-center gap-2 px-4 py-3 text-lg font-semibold text-primary">
-                  <Phone className="w-5 h-5" /> 1300 123 456
+                <a href="tel:1300001817" className="flex items-center gap-2 px-4 py-3 text-lg font-semibold text-primary">
+                  <Phone className="w-5 h-5" /> 1300 001 817
                 </a>
                 <Button
                   asChild

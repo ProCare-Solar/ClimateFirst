@@ -17,7 +17,7 @@ export default function MobileCTA() {
       <AnimatePresence>
         {visible && (
           <motion.a
-            href="tel:1300123456"
+            href="tel:1300001817"
             initial={{ scale: 0, opacity: 0 }}
             animate={{ scale: 1, opacity: 1 }}
             exit={{ scale: 0, opacity: 0 }}
@@ -39,7 +39,7 @@ export default function MobileCTA() {
             className="lg:hidden fixed bottom-0 left-0 right-0 z-40 bg-white/95 backdrop-blur-xl border-t border-border p-3 flex gap-2"
           >
             <a
-              href="tel:1300123456"
+              href="tel:1300001817"
               className="flex-1 flex items-center justify-center gap-2 py-3 rounded-xl bg-foreground text-white font-semibold text-sm"
             >
               <Phone className="w-4 h-4" /> Call Now

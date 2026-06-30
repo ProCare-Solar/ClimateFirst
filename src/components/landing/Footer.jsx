@@ -20,7 +20,7 @@ const footerNav = {
     { label: 'Contact Us', href: '#contact' },
     { label: 'Get a Quote', href: '#contact' },
     { label: 'VEU Rebates', href: '#rebates' },
-    { label: 'Emergency Service', href: 'tel:1300123456' },
+    { label: 'Emergency Service', href: 'tel:1300001817' },
   ],
 };
 
@@ -42,8 +42,8 @@ export default function Footer() {
               Melbourne&apos;s trusted experts in energy-efficient air conditioning solutions. VEU-accredited installers delivering premium comfort.
             </p>
             <div className="space-y-2">
-              <a href="tel:1300123456" className="flex items-center gap-2 text-white/70 hover:text-white transition-colors text-sm">
-                <Phone className="w-4 h-4" /> 1300 123 456
+              <a href="tel:1300001817" className="flex items-center gap-2 text-white/70 hover:text-white transition-colors text-sm">
+                <Phone className="w-4 h-4" /> 1300 001 817
               </a>
               <a href="mailto:info@climatefirst.com.au" className="flex items-center gap-2 text-white/70 hover:text-white transition-colors text-sm">
                 <Mail className="w-4 h-4" /> info@climatefirst.com.au
